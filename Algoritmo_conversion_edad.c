@@ -1,8 +1,9 @@
 #include<stdio.h>
-// 1 year = 12 meses
-//1 mes = 4 semanas
-// 1 semana = 7 dias
-// 1 dia = 24 horas
+/* 1 year = 12 meses
+1 mes = 4 semanas
+ 1 semana = 7 dias
+ 1 dia = 24 horas */
+
 int years;
 int meses;
 int semanas;

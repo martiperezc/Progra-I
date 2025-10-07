@@ -11,22 +11,15 @@ int main(){
     switch (dia)
     {
     case 1:
-        printf("Seleccionaste el dia Lunes");
+        printf("Seleccionaste el dia Lunes\n");
         break;
     case 2:
-        printf("Seleccionaste el dia Martes");
+        printf("Seleccionaste el dia Martes\n");
+        break;
     default:
     printf("No existe ese dia");
         break;
     }
-
-
-
-
-
-
-
-
 
     return 0;
 }
